@@ -7,7 +7,7 @@ export function generateFibonacci(limit: number): number[] {
     if (next > limit) break;
     sequence.push(next);
   }
-  return sequence.filter((n) => n <= limit);
+  return sequence;
 }
 
 export function generatePrimeNumbers(limit: number): number[] {
